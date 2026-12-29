@@ -1,0 +1,5 @@
+pywebview
+keyboard
+psutil
+pyaudiowpatch
+pyinstaller
